@@ -1,0 +1,19 @@
+User 22 has rated the following books, with each rating being out of 5 (1 being the lowest and 5 being the highest):
+
+To Kill a Mockingbird by Harper Lee: 4
+Of Mice and Men by John Steinbeck: 3
+The Great Gatsby by F. Scott Fitzgerald: 3
+The Seven Rings by Nora Roberts: 2
+
+
+User 33 has rated the following books, with each rating being out of 5 (1 being the lowest and 5 being the highest):
+
+Bakemonogatari Vol. 1 by Nisio Isin: 4
+Bakemonogatari Vol. 2 by Nisio Isin: 5
+To Kill a Mockingbird by Harper Lee: 4
+Of Mice and Men by John Steinbeck: 4
+The Great Gatsby by F. Scott Fitzgerald: 5
+The Seven Rings by Nora Roberts: 5
+
+Based on these rankings, how would user 22 rate "Bakemonogatari Vol. 1 by Nisio Isin"? Give only the ranking; do not explain your reasoning.
+

@@ -1,0 +1,60 @@
+alpha:0.6, embedding_size:64, learning_rate:0.001, order_len:3, reg_weight:0.0001, train_neg_sample_args:None
+Valid result:
+recall@10 : 0.1209    mrr@10 : 0.0364    ndcg@10 : 0.0558    hit@10 : 0.1209    precision@10 : 0.0121
+Test result:
+recall@10 : 0.1145    mrr@10 : 0.0352    ndcg@10 : 0.0534    hit@10 : 0.1145    precision@10 : 0.0115
+
+alpha:0.5, embedding_size:64, learning_rate:0.001, order_len:1, reg_weight:0, train_neg_sample_args:None
+Valid result:
+recall@10 : 0.0562    mrr@10 : 0.0208    ndcg@10 : 0.029    hit@10 : 0.0562    precision@10 : 0.0056
+Test result:
+recall@10 : 0.0424    mrr@10 : 0.0119    ndcg@10 : 0.0188    hit@10 : 0.0424    precision@10 : 0.0042
+
+alpha:0.2, embedding_size:64, learning_rate:0.001, order_len:3, reg_weight:0, train_neg_sample_args:None
+Valid result:
+recall@10 : 0.0562    mrr@10 : 0.0163    ndcg@10 : 0.0253    hit@10 : 0.0562    precision@10 : 0.0056
+Test result:
+recall@10 : 0.0424    mrr@10 : 0.0125    ndcg@10 : 0.0194    hit@10 : 0.0424    precision@10 : 0.0042
+
+alpha:0.5, embedding_size:64, learning_rate:0.01, order_len:2, reg_weight:0, train_neg_sample_args:None
+Valid result:
+recall@10 : 0.1294    mrr@10 : 0.0304    ndcg@10 : 0.0531    hit@10 : 0.1294    precision@10 : 0.0129
+Test result:
+recall@10 : 0.1145    mrr@10 : 0.0302    ndcg@10 : 0.0495    hit@10 : 0.1145    precision@10 : 0.0115
+
+alpha:0.5, embedding_size:64, learning_rate:0.001, order_len:5, reg_weight:0, train_neg_sample_args:None
+Valid result:
+recall@10 : 0.1198    mrr@10 : 0.0327    ndcg@10 : 0.0525    hit@10 : 0.1198    precision@10 : 0.012
+Test result:
+recall@10 : 0.1145    mrr@10 : 0.0372    ndcg@10 : 0.0549    hit@10 : 0.1145    precision@10 : 0.0115
+
+alpha:0.5, embedding_size:64, learning_rate:0.001, order_len:3, reg_weight:0.0001, train_neg_sample_args:None
+Valid result:
+recall@10 : 0.1124    mrr@10 : 0.0329    ndcg@10 : 0.0511    hit@10 : 0.1124    precision@10 : 0.0112
+Test result:
+recall@10 : 0.1082    mrr@10 : 0.0333    ndcg@10 : 0.0503    hit@10 : 0.1082    precision@10 : 0.0108
+
+alpha:0.5, embedding_size:64, learning_rate:0.01, order_len:3, reg_weight:0, train_neg_sample_args:None
+Valid result:
+recall@10 : 0.1241    mrr@10 : 0.0308    ndcg@10 : 0.0521    hit@10 : 0.1241    precision@10 : 0.0124
+Test result:
+recall@10 : 0.1124    mrr@10 : 0.0298    ndcg@10 : 0.0486    hit@10 : 0.1124    precision@10 : 0.0112
+
+alpha:0.5, embedding_size:64, learning_rate:0.001, order_len:2, reg_weight:0.0001, train_neg_sample_args:None
+Valid result:
+recall@10 : 0.0954    mrr@10 : 0.0302    ndcg@10 : 0.0451    hit@10 : 0.0954    precision@10 : 0.0095
+Test result:
+recall@10 : 0.1018    mrr@10 : 0.0251    ndcg@10 : 0.0426    hit@10 : 0.1018    precision@10 : 0.0102
+
+alpha:0.6, embedding_size:64, learning_rate:0.001, order_len:1, reg_weight:0.0001, train_neg_sample_args:None
+Valid result:
+recall@10 : 0.0657    mrr@10 : 0.0235    ndcg@10 : 0.0332    hit@10 : 0.0657    precision@10 : 0.0066
+Test result:
+recall@10 : 0.0467    mrr@10 : 0.0135    ndcg@10 : 0.0211    hit@10 : 0.0467    precision@10 : 0.0047
+
+alpha:0.2, embedding_size:64, learning_rate:0.01, order_len:2, reg_weight:0, train_neg_sample_args:None
+Valid result:
+recall@10 : 0.1145    mrr@10 : 0.0283    ndcg@10 : 0.048    hit@10 : 0.1145    precision@10 : 0.0115
+Test result:
+recall@10 : 0.1007    mrr@10 : 0.0266    ndcg@10 : 0.0436    hit@10 : 0.1007    precision@10 : 0.0101
+

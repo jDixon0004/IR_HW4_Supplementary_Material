@@ -1,0 +1,90 @@
+learning_rate:0.005, train_batch_size:1024
+Valid result:
+recall@10 : 0.1082    mrr@10 : 0.036    ndcg@10 : 0.0526    hit@10 : 0.1082    precision@10 : 0.0108
+Test result:
+recall@10 : 0.1071    mrr@10 : 0.0361    ndcg@10 : 0.0524    hit@10 : 0.1071    precision@10 : 0.0107
+
+learning_rate:0.0005, train_batch_size:512
+Valid result:
+recall@10 : 0.1188    mrr@10 : 0.0366    ndcg@10 : 0.0551    hit@10 : 0.1188    precision@10 : 0.0119
+Test result:
+recall@10 : 0.1029    mrr@10 : 0.0295    ndcg@10 : 0.0464    hit@10 : 0.1029    precision@10 : 0.0103
+
+learning_rate:0.0001, train_batch_size:1024
+Valid result:
+recall@10 : 0.0954    mrr@10 : 0.0303    ndcg@10 : 0.0452    hit@10 : 0.0954    precision@10 : 0.0095
+Test result:
+recall@10 : 0.071    mrr@10 : 0.0197    ndcg@10 : 0.0315    hit@10 : 0.071    precision@10 : 0.0071
+
+learning_rate:0.001, train_batch_size:512
+Valid result:
+recall@10 : 0.1124    mrr@10 : 0.0367    ndcg@10 : 0.0539    hit@10 : 0.1124    precision@10 : 0.0112
+Test result:
+recall@10 : 0.1018    mrr@10 : 0.0289    ndcg@10 : 0.0457    hit@10 : 0.1018    precision@10 : 0.0102
+
+learning_rate:0.005, train_batch_size:512
+Valid result:
+recall@10 : 0.1029    mrr@10 : 0.0301    ndcg@10 : 0.0467    hit@10 : 0.1029    precision@10 : 0.0103
+Test result:
+recall@10 : 0.0923    mrr@10 : 0.0263    ndcg@10 : 0.0415    hit@10 : 0.0923    precision@10 : 0.0092
+
+learning_rate:0.01, train_batch_size:2048
+Valid result:
+recall@10 : 0.1262    mrr@10 : 0.0344    ndcg@10 : 0.0554    hit@10 : 0.1262    precision@10 : 0.0126
+Test result:
+recall@10 : 0.1029    mrr@10 : 0.03    ndcg@10 : 0.0466    hit@10 : 0.1029    precision@10 : 0.0103
+
+learning_rate:0.005, train_batch_size:2048
+Valid result:
+recall@10 : 0.1177    mrr@10 : 0.0364    ndcg@10 : 0.0551    hit@10 : 0.1177    precision@10 : 0.0118
+Test result:
+recall@10 : 0.1071    mrr@10 : 0.029    ndcg@10 : 0.047    hit@10 : 0.1071    precision@10 : 0.0107
+
+learning_rate:0.001, train_batch_size:2048
+Valid result:
+recall@10 : 0.0891    mrr@10 : 0.0297    ndcg@10 : 0.0435    hit@10 : 0.0891    precision@10 : 0.0089
+Test result:
+recall@10 : 0.0679    mrr@10 : 0.019    ndcg@10 : 0.0302    hit@10 : 0.0679    precision@10 : 0.0068
+
+learning_rate:0.01, train_batch_size:512
+Valid result:
+recall@10 : 0.0901    mrr@10 : 0.0291    ndcg@10 : 0.0431    hit@10 : 0.0901    precision@10 : 0.009
+Test result:
+recall@10 : 0.0774    mrr@10 : 0.0271    ndcg@10 : 0.0387    hit@10 : 0.0774    precision@10 : 0.0077
+
+learning_rate:0.001, train_batch_size:1024
+Valid result:
+recall@10 : 0.105    mrr@10 : 0.0343    ndcg@10 : 0.0503    hit@10 : 0.105    precision@10 : 0.0105
+Test result:
+recall@10 : 0.0933    mrr@10 : 0.0285    ndcg@10 : 0.0433    hit@10 : 0.0933    precision@10 : 0.0093
+
+learning_rate:0.01, train_batch_size:1024
+Valid result:
+recall@10 : 0.1166    mrr@10 : 0.0329    ndcg@10 : 0.0523    hit@10 : 0.1166    precision@10 : 0.0117
+Test result:
+recall@10 : 0.1082    mrr@10 : 0.0309    ndcg@10 : 0.0488    hit@10 : 0.1082    precision@10 : 0.0108
+
+learning_rate:0.0001, train_batch_size:2048
+Valid result:
+recall@10 : 0.0986    mrr@10 : 0.0296    ndcg@10 : 0.0453    hit@10 : 0.0986    precision@10 : 0.0099
+Test result:
+recall@10 : 0.0742    mrr@10 : 0.0192    ndcg@10 : 0.0317    hit@10 : 0.0742    precision@10 : 0.0074
+
+learning_rate:0.0005, train_batch_size:1024
+Valid result:
+recall@10 : 0.1188    mrr@10 : 0.0375    ndcg@10 : 0.056    hit@10 : 0.1188    precision@10 : 0.0119
+Test result:
+recall@10 : 0.1018    mrr@10 : 0.0302    ndcg@10 : 0.0467    hit@10 : 0.1018    precision@10 : 0.0102
+
+learning_rate:0.0001, train_batch_size:512
+Valid result:
+recall@10 : 0.1039    mrr@10 : 0.0303    ndcg@10 : 0.0472    hit@10 : 0.1039    precision@10 : 0.0104
+Test result:
+recall@10 : 0.0806    mrr@10 : 0.0242    ndcg@10 : 0.0372    hit@10 : 0.0806    precision@10 : 0.0081
+
+learning_rate:0.0005, train_batch_size:2048
+Valid result:
+recall@10 : 0.0901    mrr@10 : 0.0309    ndcg@10 : 0.0445    hit@10 : 0.0901    precision@10 : 0.009
+Test result:
+recall@10 : 0.07    mrr@10 : 0.018    ndcg@10 : 0.0298    hit@10 : 0.07    precision@10 : 0.007
+

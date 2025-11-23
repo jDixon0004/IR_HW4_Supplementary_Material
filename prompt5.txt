@@ -1,0 +1,15 @@
+User 123 has rated the following books, with each rating being out of 5 (1 being the lowest and 5 being the highest):
+
+
+To Kill a Mockingbird by Harper Lee: 3
+Romeo and Juliet by William Shakespeare: 3
+Lord of the Flies by William Golding: 5
+The Outsiders by S.E. Hinton: 2
+1984 by George Orwell: 4
+Hatchet by Gary Paulsen: 2
+The Heart of Darkness by Joseph Conrad: 5
+Island of the Blue Dolphins by Scott O'Dell: 2
+The Giver by Lois Lowry: 2
+
+Predict how user 123 will rate "Frankenstein by Mary Shelly". Output only the rating; do not explain your reasoning.
+
